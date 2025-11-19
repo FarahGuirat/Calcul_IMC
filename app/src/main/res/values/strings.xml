@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calcul_IMC</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="etPrenom">Entrez votre prénom</string>
+    <string name="etPoids">Entrez votre poids (kg)</string>
+    <string name="etTaille">Entrez votre taille (m)</string>
+    <string name="radio_mr">Monsieur</string>
+    <string name="radio_mme">Madame</string>
+</resources>
